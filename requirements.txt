@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+evaluate
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+scipy
+notebook
+nbformat
